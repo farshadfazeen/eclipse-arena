@@ -1,470 +1,228 @@
-# 🎮 Eclipse Arena
+<div align="center">
 
-A multi-page gaming storefront website designed and developed from scratch using **HTML and CSS**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F1A,50:12192B,100:1DE9B6&height=230&section=header&text=ECLIPSE%20ARENA&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Discover%20.%20Explore%20.%20Play&descAlignY=60&descSize=20" width="100%" />
 
-Eclipse Arena was created as a complete front-end web design project, progressing from client/user requirements and medium-fidelity wireframes to a branded desktop website with game discovery, promotional content, support features, consistent navigation, hover interactions, and cross-browser testing.
+<img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=600&size=24&pause=1000&color=1DE9B6&center=true&vCenter=true&width=650&lines=Gaming+Storefront+Website;Built+with+HTML5+and+CSS3;Designed+from+Wireframes+to+Interface" alt="Eclipse Arena" />
 
----
+<br/>
 
-## 🌐 View the Complete Website
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-### ▶ Full Front-End Walkthrough
+![Project Type](https://img.shields.io/badge/Project-Frontend-1DE9B6?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Static%20Website-12192B?style=flat-square)
+![Pages](https://img.shields.io/badge/Pages-4-1DE9B6?style=flat-square)
+![GitHub](https://img.shields.io/badge/Version%20Control-GitHub-181717?style=flat-square&logo=github)
 
-Watch the complete Eclipse Arena website and browse through all major pages and sections:
+A dark-themed gaming storefront featuring game discovery,
+genre-based catalogues, promotional content and a dedicated support interface.
 
-[**Watch Eclipse Arena Website Walkthrough**](https://drive.google.com/file/d/18LzOQyMkNPJagH1G_vQ5oMF44ZWjNbWc/view?usp=sharing)
+<br/>
 
-### 💻 Source Code
+<a href="YOUR_VERCEL_LIVE_LINK">
+  <img src="https://img.shields.io/badge/LIVE%20WEBSITE-Explore%20Now-1DE9B6?style=for-the-badge&logo=vercel&logoColor=black" />
+</a>
 
-[**View Eclipse Arena on GitHub**](https://github.com/farshadfazeen/eclipse-arena)
+<a href="https://drive.google.com/file/d/18LzOQyMkNPJagH1G_vQ5oMF44ZWjNbWc/view?usp=sharing">
+  <img src="https://img.shields.io/badge/VIDEO-Walkthrough-12192B?style=for-the-badge&logo=googledrive&logoColor=white" />
+</a>
 
-### ✏️ Wireframes
+<a href="./Source_code/draw.io%20wireframes/">
+  <img src="https://img.shields.io/badge/DESIGN-Wireframes-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
+</a>
 
-The repository also includes the original **Draw.io wireframes and exported PNG designs** used to plan the website before development.
-
-[**View Wireframes**](./Source_code/draw.io%20wireframes/)
-
----
-
-## 🖥️ Website Preview
-
-<p align="center">
-  <img width="100%" alt="Eclipse Arena Home Page" src="https://github.com/user-attachments/assets/1df9101a-3568-4e75-a3b8-5359e83bd86a" />
-</p>
-
-> The image above shows the Eclipse Arena home page. Use the walkthrough link above to view the complete multi-page front-end experience.
-
----
-
-## 📌 Project Overview
-
-**Eclipse Arena** is a fictional digital gaming store designed to provide users with a visually engaging way to discover games, browse different genres, explore promotions, read gaming updates, learn about the platform, and access support information.
-
-The project focused on creating a strong gaming identity while keeping navigation clear and consistent across the website.
-
-The final website contains four main pages:
-
-```text
-Eclipse Arena
-│
-├── Home
-├── All Games
-├── About
-└── Support
-```
-
-Each page shares the same core visual language, including a fixed sidebar, dark gaming-inspired interface, teal accent colour, consistent typography, structured sections, and reusable footer/navigation elements.
+</div>
 
 ---
 
-## ✨ Main Pages
+## Overview
 
-### 🏠 Home
+**Eclipse Arena** is a multi-page gaming storefront interface
+designed and developed from scratch using HTML5 and CSS3.
 
-The Home page acts as the main entry point to Eclipse Arena.
+The project explores the design of a digital gaming marketplace,
+allowing visitors to browse game catalogues, discover featured
+titles, explore promotional content and view support information.
 
-It includes:
+The website follows a consistent gaming-inspired visual identity,
+combining dark backgrounds, turquoise accents, structured layouts
+and CSS-based interactions.
 
-- Featured / top-selling game hero section
-- Game categories
-- Best Sellers
-- New Arrivals
-- Promotional discounts
-- Free-to-play games
+No frontend frameworks or backend services are required.
+
+## Website Preview
+
+<div align="center">
+
+<img width="100%" alt="Eclipse Arena Homepage" src="https://github.com/user-attachments/assets/1df9101a-3568-4e75-a3b8-5359e83bd86a" />
+
+<p><i>Eclipse Arena — Gaming Storefront Interface</i></p>
+
+</div>
+
+## Main Features
+
+- Multi-page website with consistent navigation
+- Featured games and promotional banners
+- Genre-based gaming catalogues
+- Best sellers and new arrivals
+- Discounted and free-to-play game sections
 - Gaming news and updates
-- Newsletter signup section
-- Footer navigation and social links
+- Dark gaming-inspired visual design
+- CSS hover effects and transitions
+- Game cards with price overlays
+- Community and support interface
+- Medium-fidelity wireframe documentation
 
-The page is designed to give users several ways to discover content without needing to immediately visit the complete games catalogue.
+## Website Pages
 
----
-
-### 🎯 All Games
-
-The All Games page presents the wider game catalogue organised by genre.
-
-The main categories include:
-
-- First-Person Shooters
-- Action-Adventure
-- Horror
-- Role-Playing Games
-
-Large category banners and game-card grids are used to separate genres clearly and make browsing easier.
-
----
-
-### 👥 About
-
-The About page introduces the fictional Eclipse Arena brand.
-
-It includes:
-
-- Platform statistics
-- Brand story
-- Mission
-- Team section
-- Core values
-- Testimonials
-- Consistent footer navigation
-
-The purpose of this page is to build trust and give the gaming platform a more complete brand identity.
-
----
-
-### 🛟 Support
-
-The Support page provides a structured help-centre experience.
-
-It includes:
-
-- Contact information
-- PyroBot AI-support concept
-- Search interface
-- Community discussions
-- Solved / popular discussion indicators
-- Frequently Asked Questions
-- Support links
-- Footer navigation
-
-The PyroBot section represents the interface concept for instant AI-assisted support within the website.
-
-> Eclipse Arena is a static front-end project, so the AI support interface is a visual concept rather than a connected AI service.
-
----
-
-## 🧭 Navigation
-
-A fixed sidebar provides access to the main sections of the website:
-
-```text
-Home
-All Games
-About
-Support
-```
-
-The sidebar also provides quick access to game categories such as:
-
-```text
-Shooter
-Action
-Horror
-Role-Playing
-```
-
-Keeping the navigation fixed allows users to move between pages without losing access to the main menu while scrolling through longer sections.
-
----
-
-## 🎨 Visual Design
-
-Eclipse Arena uses a dark visual style inspired by modern gaming platforms.
-
-### Main Colour Palette
-
-| Colour | Usage |
+| Page | Description |
 |---|---|
-| `#1de9b6` | Main teal accent, hover states, titles and highlights |
-| `#12192b` | Sidebar, cards and secondary dark sections |
-| `#0a0f1a` | Main dark background |
-| `#e6e6e6` | Primary readable text |
-| `#cccccc` | Supporting and secondary text |
+| Home | Featured games, categories, promotions, new arrivals and gaming updates |
+| All Games | Game catalogue organised into different genres |
+| About | Brand identity, story, mission and illustrative company content |
+| Support | Support interface, community discussion concepts and FAQs |
 
-The teal accent is repeated throughout the interface to give users consistent visual feedback when interacting with buttons, links, cards, and icons.
+### Game Categories
 
----
+| Category | Description |
+|---|---|
+| Shooter | First-person and action-oriented shooting games |
+| Action-Adventure | Exploration, action and story-driven games |
+| Horror | Survival horror and suspense-based games |
+| Role-Playing | Character progression and immersive RPG experiences |
 
-## 🧩 Design Principles
+## Technology Stack
 
-Several core design principles were applied throughout the project.
+<div align="center">
 
-### Contrast
+<img src="https://skillicons.dev/icons?i=html,css,vscode,git,github,vercel&theme=dark" />
 
-Light text and bright teal highlights are placed against dark backgrounds to improve visibility.
+</div>
 
-### Alignment
+| Technology | Application |
+|---|---|
+| HTML5 | Page structure, navigation, content and semantic elements |
+| CSS3 | Styling, typography, colours, spacing and visual effects |
+| CSS Grid | Game catalogues, category cards and footer layouts |
+| Flexbox | Component alignment and content positioning |
+| Font Awesome | Navigation and interface icons |
+| Draw.io | Wireframing and interface planning |
+| VS Code | Source code development |
+| Browser DevTools | Layout inspection, debugging and testing |
+| Git & GitHub | Version control and source code management |
+| Vercel | Static website hosting and deployment |
 
-Game cards, page sections, navigation elements, and footer content follow structured grid alignment.
+## Frontend Architecture
 
-### Repetition
+```mermaid
+flowchart TD
+    A[Web Browser] --> B[HTML Pages]
 
-Colours, hover effects, typography, buttons, navigation styles, and card layouts are reused across pages to create consistency.
+    B --> C[Home]
+    B --> D[All Games]
+    B --> E[About]
+    B --> F[Support]
 
-### Proximity
+    C --> G[CSS Stylesheets]
+    D --> G
+    E --> G
+    F --> G
 
-Related information such as game artwork, pricing, and actions is grouped together.
+    C --> H[Image Resources]
+    D --> H
+    E --> H
+    F --> H
 
-### Balance
+    G --> I[Rendered User Interface]
+    H --> I
 
-The fixed sidebar is balanced against the main content area while individual sections use consistent spacing and layout.
-
----
-
-## ✏️ Wireframing & Design Process
-
-Before development, the site was planned through **medium-fidelity wireframes created in Draw.io**.
-
-Wireframes were created for the major sections of:
-
-```text
-Home
-├── Navigation & Hero
-├── Categories
-├── Featured Games
-├── Discounts
-├── Free-to-Play
-├── Updates
-└── Signup & Footer
-
-All Games
-├── Shooter
-├── Action-Adventure
-├── Horror
-└── RPG
-
-About
-├── Story & Mission
-├── Team & Values
-└── Testimonials & Footer
-
-Support
-├── Banner & AI Support
-├── Community Discussions
-└── FAQ & Footer
+    style A fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style B fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style G fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style H fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style I fill:#1DE9B6,color:#0A0F1A,stroke:#1DE9B6
 ```
 
-The repository contains both:
+Eclipse Arena follows a static frontend architecture.
 
-- Editable `.drawio` files
-- Exported `.png` wireframes
+HTML defines the website structure, CSS controls the visual
+presentation, and locally stored resources provide game artwork,
+branding and promotional imagery.
 
-This makes it possible to compare the original design planning with the final website implementation.
+The website runs directly in the browser without requiring a
+backend server, REST API, database or application framework.
 
----
+## UI Design
 
-## 🔄 From Wireframe to Final UI
+The visual identity is inspired by modern digital gaming platforms,
+with a dark interface and bright turquoise highlights.
 
-The development process moved through several stages:
+### Colour Palette
 
-```text
-Requirements
-      ↓
-Site Planning
-      ↓
-Wireframes
-      ↓
-Visual Design
-      ↓
-HTML Structure
-      ↓
-CSS Styling
-      ↓
-Multi-Page Integration
-      ↓
-Testing
-      ↓
-Final Front-End
-```
+<div align="center">
 
-The initial wireframes focused on layout and structure.
+![Background](https://img.shields.io/badge/Background-%230A0F1A-0A0F1A?style=for-the-badge)
+![Surface](https://img.shields.io/badge/Surface-%2312192B-12192B?style=for-the-badge)
+![Accent](https://img.shields.io/badge/Accent-%231DE9B6-1DE9B6?style=for-the-badge)
+![Text](https://img.shields.io/badge/Text-%23E6E6E6-E6E6E6?style=for-the-badge)
 
-During development, those basic layouts were expanded with:
+</div>
 
-- Final branding
-- Game artwork
-- Typography
-- Dark backgrounds
-- Teal accent colours
-- Hover effects
-- Price overlays
-- Promotional sections
-- Icons
-- Consistent navigation
-- Grid-based layouts
+### Design Principles
 
----
+- Consistent colour palette and typography
+- Clear visual hierarchy
+- Structured alignment using CSS Grid and Flexbox
+- Reusable navigation and footer patterns
+- Contrast between dark backgrounds and highlighted elements
+- Consistent spacing and content grouping
 
-## 💫 Front-End Interactions
+### CSS Interactions
 
-Although the project is static, CSS was used extensively to provide visual interaction.
-
-Examples include:
+The website uses native CSS features to create visual feedback:
 
 - Navigation hover states
-- Teal link highlights
 - Game-card glow effects
-- Category-card hover effects
+- Smooth CSS transitions
 - Button colour changes
-- Social-icon hover states
-- Price overlays
-- Discount-card effects
-- FAQ hover styling
-- Support-search button feedback
+- Category-card highlights
+- Positioned price overlays
 
-These interactions help make the static website feel more responsive and engaging.
+These effects are implemented without JavaScript or external
+animation libraries.
 
----
+## Design & Development Process
 
-## 🛠️ Technologies Used
+```mermaid
+flowchart LR
+    A[Requirements] --> B[Wireframes]
+    B --> C[Visual Design]
+    C --> D[HTML]
+    D --> E[CSS]
+    E --> F[Testing]
+    F --> G[Deployment]
 
-| Technology | Purpose |
-|---|---|
-| **HTML5** | Website structure and content |
-| **CSS3** | Layout, visual styling and interactions |
-| **CSS Grid** | Game cards and structured layouts |
-| **Flexbox** | Selected page alignment |
-| **Font Awesome** | Navigation and social-media icons |
-| **Draw.io** | Medium-fidelity wireframes |
-| **Google Chrome DevTools** | Testing and debugging |
-
-The final website does not require a framework, backend, or database.
-
----
-
-## 📱 Responsiveness
-
-The project was primarily designed as a **desktop front-end website**.
-
-Desktop layouts use structured grids and fixed navigation successfully, but testing identified that the current implementation is **not fully responsive on smaller/mobile screens**.
-
-Some images and content areas can lose their intended proportions or extend beyond the available screen width.
-
-This is documented as a current project limitation rather than presenting the site as fully responsive.
-
----
-
-## 🧪 Testing
-
-A structured test plan was created and the final website was evaluated in several areas.
-
-Testing covered:
-
-- Links and buttons
-- Scripts / external resources
-- Security applicability
-- Layout consistency
-- Error handling
-- Images
-- Forms
-- Browser compatibility
-
-### Final Test Summary
-
-| Test Area | Result |
-|---|---|
-| Links & Buttons | 11 / 11 Passed |
-| Scripts | 2 Not Applicable |
-| Security | 1 Not Applicable |
-| Layout | 3 / 3 Passed |
-| Error Handling | 3 / 3 Passed |
-| Images | 2 Passed, 1 Failed |
-| Forms | 2 Passed, 1 Not Applicable |
-| Browser Compatibility | 3 / 3 Passed |
-
-Overall:
-
-```text
-29 tests performed/reviewed
-24 passed
-1 failed
-4 not applicable
-≈83% overall test success
+    style A fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style B fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style C fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style D fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style E fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style F fill:#12192B,color:#FFFFFF,stroke:#1DE9B6
+    style G fill:#1DE9B6,color:#0A0F1A,stroke:#1DE9B6
 ```
 
-The single failed test related to **image responsiveness/aspect ratio on smaller screens**.
+The website was planned using medium-fidelity wireframes before
+being translated into a complete HTML and CSS interface.
 
----
+The original editable Draw.io files and exported wireframe images
+are preserved in the repository.
 
-## ✅ What Was Tested Successfully
+[Explore the original wireframes](./Source_code/draw.io%20wireframes/)
 
-Testing confirmed that:
-
-- Main navigation links work
-- Category links work
-- Footer links work
-- Game cards on the Home page link correctly
-- Hover states work consistently
-- Social icons display correctly
-- CSS files load correctly
-- Image resources load correctly
-- No broken resource paths were detected
-- No critical browser-console errors were found
-- Alt text is included on images
-- Main page layouts remain consistent
-- The site works across multiple desktop browsers
-
----
-
-## 🌍 Browser Compatibility
-
-The website was manually checked in:
-
-- Google Chrome
-- Mozilla Firefox
-- Microsoft Edge
-
-The main structure, spacing, content and navigation worked across all three browsers.
-
-A minor spacing difference was observed in Edge, but it did not affect the overall functionality of the website.
-
----
-
-## 📝 Forms
-
-The Home page includes an email-subscription interface, and the Support page contains a support-search field.
-
-Because Eclipse Arena is currently a static front-end project:
-
-- User input can be entered
-- The controls are visually styled
-- There is no backend submission
-- Email validation is not currently implemented
-- The PyroBot search field is not connected to an AI service
-
-These elements demonstrate the intended UI and can be connected to functional services in a future version.
-
----
-
-## 🐞 Development Challenges
-
-Several practical front-end problems were identified and solved while developing the project.
-
-### CSS File Paths
-
-After reorganising project folders, CSS paths had to be corrected so each HTML page could locate its stylesheet properly.
-
-### Sidebar Overlap
-
-The fixed sidebar originally overlapped some page content.
-
-Appropriate left spacing was added to keep the main content positioned beside the sidebar.
-
-### Price Tag Positioning
-
-Game-card prices originally appeared beneath the cards rather than over the images.
-
-Relative and absolute positioning were used to correctly anchor price labels at the bottom of each card.
-
-### Footer Layout
-
-An early Flexbox footer did not provide the intended alignment.
-
-The layout was changed to **CSS Grid**, producing four evenly spaced footer columns.
-
-### Hover Styling
-
-A hover selector was initially written incorrectly as a normal class.
-
-Correcting it to the CSS `:hover` pseudo-class restored the expected interaction.
-
-### HTML Structure
-
-Missing closing `</body>` and `</html>` tags were identified and corrected to keep the HTML structure valid and maintainable.
-
----
-
-## 📂 Repository Structure
+## Project Structure
 
 ```text
 eclipse-arena/
@@ -493,124 +251,158 @@ eclipse-arena/
 │       ├── About/
 │       └── Support/
 │
+├── index.html
 ├── .gitignore
 └── README.md
 ```
 
----
+| Directory | Responsibility |
+|---|---|
+| HTML | Individual website pages |
+| CSS | Page-specific stylesheets |
+| Resources | Game artwork, banners, logos and interface images |
+| draw.io wireframes | Original design planning files |
+| Root index.html | Website deployment entry point |
 
-## 🚀 Running Eclipse Arena
+## Technical Implementation
 
-No installation or package manager is required.
+| Concept | Implementation |
+|---|---|
+| CSS Grid | Multi-column game cards and footer sections |
+| Flexbox | Horizontal alignment and component positioning |
+| Fixed Positioning | Persistent sidebar navigation |
+| Relative & Absolute Positioning | Price overlays on game cards |
+| CSS Transitions | Smooth visual feedback |
+| Pseudo-classes | Hover-based interactions |
+| Relative File Paths | Connecting HTML, CSS and image resources |
+| External Stylesheets | Separation of content and presentation |
 
-### 1. Clone the repository
+## Testing & Compatibility
+
+The website was manually evaluated using a structured
+frontend testing process.
+
+Testing included page navigation, resource loading, layout
+consistency, CSS interactions and browser compatibility.
+
+### Browser Compatibility
+
+| Browser | Original Test Result |
+|---|---|
+| Google Chrome | Passed |
+| Mozilla Firefox | Passed |
+| Microsoft Edge | Passed |
+
+### Original Testing Summary
+
+![Passed](https://img.shields.io/badge/Passed-24-1DE9B6?style=flat-square)
+![Failed](https://img.shields.io/badge/Failed-1-red?style=flat-square)
+![Not Applicable](https://img.shields.io/badge/Not%20Applicable-4-grey?style=flat-square)
+
+A total of 29 test cases were performed or reviewed during
+the original development process.
+
+The identified failed test concerned image responsiveness
+on smaller screen sizes.
+
+## Run Locally
+
+No package manager, framework or additional dependencies
+are required.
+
+### Clone the Repository
 
 ```bash
 git clone https://github.com/farshadfazeen/eclipse-arena.git
+cd eclipse-arena
 ```
 
-### 2. Open the project
+### Open the Website
 
 Navigate to:
 
 ```text
-Source_code/HTML/
+Source_code/HTML/index.html
 ```
 
-### 3. Launch the website
+Open the file in a modern web browser.
 
-Open:
+Alternatively, use a local development server:
+
+```bash
+python -m http.server 5500
+```
+
+Then visit:
 
 ```text
-index.html
+http://localhost:5500/Source_code/HTML/index.html
 ```
 
-in a modern web browser.
+Python is only used here as an optional local development server
+and is not a dependency of the website.
 
-For the intended presentation, a desktop browser is recommended.
+## Deployment
 
----
+The website is configured for static hosting through Vercel.
 
-## 📈 Future Improvements
+| Configuration | Value |
+|---|---|
+| Platform | Vercel |
+| Application Type | Static Frontend |
+| Framework | None |
+| Backend | Not Required |
+| Database | Not Required |
+| Environment Variables | Not Required |
 
-The current project can be extended further with:
+**Live Website:** [Launch Eclipse Arena](YOUR_VERCEL_LIVE_LINK)
 
-- Fully responsive mobile layouts
-- CSS media queries
-- Improved responsive image handling
-- Email form validation
-- Functional newsletter submission
-- JavaScript interactions
-- Search and filtering
-- Shopping cart functionality
-- Wishlist functionality
-- User accounts
-- Backend integration
-- Database connectivity
-- Functional AI support
-- Online checkout
-- Live deployment
+## Current Scope
 
----
+Eclipse Arena is a desktop-oriented frontend storefront concept.
 
-## 🎓 Academic Context
+The purchase controls, newsletter interface, support search,
+community discussions and PyroBot assistant represent visual
+interface concepts rather than connected services.
 
-Eclipse Arena was developed for **Unit 13: Website Design & Development** as part of a **Higher National Diploma in Computing**.
+The website does not process real purchases, store customer
+information or provide actual AI-powered support.
 
-The project involved:
+The current layout is optimized for desktop browsing and is
+not fully responsive on mobile devices.
 
-- Analysing web-development concepts
-- Planning client and user requirements
-- Producing medium-fidelity wireframes
-- Designing a branded multi-page website
-- Developing the website using HTML and CSS
-- Solving implementation problems
-- Creating a structured test plan
-- Testing links, layouts, images, forms and browser compatibility
-- Evaluating the final website and identifying future improvements
+## Future Improvements
 
----
+- Responsive mobile and tablet layouts
+- Optimized image resources and lazy loading
+- Improved keyboard accessibility
+- JavaScript-based search and filtering
+- Interactive shopping cart
+- Functional form validation
 
-## 💡 What I Learned
+## Media & Attribution
 
-This project strengthened my practical experience with:
+Eclipse Arena is an independent gaming storefront UI concept.
 
-- HTML5
-- CSS3
-- Multi-page website development
-- CSS Grid
-- Flexbox
-- Fixed navigation
-- Hover interactions
-- Visual hierarchy
-- Wireframing
-- Draw.io
-- UI design
-- File and folder organisation
-- Relative paths
-- Browser developer tools
-- Cross-browser testing
-- Accessibility basics
-- Alt text
-- Test planning
-- Debugging front-end layouts
-- Translating wireframes into a complete website
+Game titles, artwork, trademarks and third-party media belong
+to their respective owners. The project is not affiliated with
+the featured publishers, gaming companies or individuals.
+
+Illustrative team profiles, statistics and testimonials are
+fictional demonstration content.
 
 ---
 
-## 👤 Developer
+<div align="center">
 
-**M Farshad**
+### M Farshad
 
-Software Developer  
-Colombo, Sri Lanka
+[![GitHub](https://img.shields.io/badge/GitHub-farshadfazeen-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/farshadfazeen)
 
-GitHub: [@farshadfazeen](https://github.com/farshadfazeen)
+**ECLIPSE ARENA**
 
----
+*Designed from scratch. Built with HTML & CSS.*
 
-## 📄 Project Note
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F1A,50:12192B,100:1DE9B6&height=120&section=footer" width="100%" />
 
-Eclipse Arena is an academic front-end project created to demonstrate website planning, wireframing, HTML/CSS implementation, visual design, debugging, and structured website testing.
-
-Game names, artwork, logos and related third-party media shown inside the demonstration interface belong to their respective owners and are used only as part of the educational UI concept.
+</div>

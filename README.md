@@ -21,7 +21,7 @@ genre-based catalogues, promotional content and a dedicated support interface.
 
 <br/>
 
-<a href="YOUR_VERCEL_LIVE_LINK">
+<a href="eclipse-arena-eight.vercel.app">
   <img src="https://img.shields.io/badge/LIVE%20WEBSITE-Explore%20Now-1DE9B6?style=for-the-badge&logo=vercel&logoColor=black" />
 </a>
 
